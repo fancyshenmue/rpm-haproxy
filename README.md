@@ -14,9 +14,9 @@ Perform the following steps on a build box as a regular user.
 ## Checkout this repository
 
     cd /opt
-    git clone https://github.com/DBezemer/rpm-haproxy.git 
+    git clone https://github.com/DBezemer/rpm-haproxy.git
     cd ./rpm-haproxy
-    git checkout 2.0
+    git checkout 3.2
 
 ## Build using makefile
     make

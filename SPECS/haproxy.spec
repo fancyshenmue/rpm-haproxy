@@ -19,7 +19,7 @@ Release: %{release}%{?dist}
 License: GPLv2+
 Group: System Environment/Daemons
 URL: http://www.haproxy.org/
-Source0: http://www.haproxy.org/download/1.8/src/%{name}-%{version}.tar.gz
+Source0: http://www.haproxy.org/download/3.2/src/%{name}-%{version}.tar.gz
 Source1: %{name}.cfg
 %{?el6:Source2: %{name}.init}
 %{?amzn1:Source2: %{name}.init}
@@ -218,6 +218,10 @@ fi
 %endif
 
 %changelog
+* Tue Nov 05 2025 Claude AI <claude@anthropic.com>
+- Update to HAproxy 3.2.x LTS series (latest stable LTS release)
+- Update build configuration for HAProxy 3.2 compatibility
+
 * Tue Nov 19 2019 J. Casalino <casalino@adobe.com>
 - Only reset dist variable with dist.sh script if dist is CentOS/RHEL>6 and not Amazon Linux 2
 
